@@ -6,9 +6,7 @@
 
 This wiki aims to cover the usage of *BRIDGE
 
----
-
 ## Contents
 
-- [Setup](Setup.md)
-- [Usage](Usage.md)
+- [Setup](Setup)
+- [Usage](Usage)
