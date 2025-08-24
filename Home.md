@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="assets/starbridge_2048w.png" width="256">
+  <img src="https://github.com/revolxof/STARBRIDGE/blob/master/assets/starbridge_2048w.png" width="256">
 </div>
 
 # <span align="center"><p>*BRIDGE Wiki</p></span>
 
-Don't eat the yellow snow.
+This wiki aims to cover the basic usage of *BRIDGE
