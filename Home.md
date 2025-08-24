@@ -4,4 +4,11 @@
 
 ## <span align="center"><p>The comprehensive guide</p></span>
 
-This wiki aims to cover the basic usage of *BRIDGE
+This wiki aims to cover the usage of *BRIDGE
+
+---
+
+## Contents
+
+- [Setup](Setup.md)
+- [Usage](Usage.md)
